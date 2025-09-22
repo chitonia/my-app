@@ -1,0 +1,42 @@
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; 
+  background:none;
+  gap: 15px;
+}
+.btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.btn-signin {
+  background:pink;
+  color: white;
+}
+.btn-signin:hover {
+  background: blueviolet;
+}
+
+.btn-getstarted {
+  background: greenyellow;
+  color: white;
+  font-weight: bold;
+}
+.btn-getstarted:hover {
+  background: purple;
+}
+.btn-contactUs {
+  background: goldenrod;
+  border: 2px solid;
+  color: indigo;
+}
+.btn-contact:hover {
+  background: orange;
+  color: white;
+}
+
